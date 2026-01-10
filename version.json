@@ -1,0 +1,7 @@
+{
+  "version": "1.3.0",
+  "latest_version": "1.4.0",
+  "download_url": "https://github.com/shaanikhaan494-stack/VideoDownloaderPro/releases/download/v1.4.0/VideoDownloaderPro.Setup.exe",
+  "changelog": "✅ Version 1.4.0\n\n• Fixed all download tracking issues\n• Added proper window title with progress\n• Auto-close download window after completion\n• Fixed multiple download tracking\n• Dark buttons for better visibility\n• Real-time update system\n• Auto-download updates without browser",
+  "update_available": true
+}
